@@ -1,0 +1,8 @@
+name: NullZone
+version: '0.1.0'
+main: me.mukithasan.nullZone.NullZone
+api-version: '1.21'
+prefix: [ nullzone ]
+load: STARTUP
+authors: [ MukitHasan ]
+description: A plugin to give player head
